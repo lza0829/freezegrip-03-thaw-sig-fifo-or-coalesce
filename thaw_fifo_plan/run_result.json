@@ -1,0 +1,15 @@
+{
+  "mode": "fifo",
+  "ok": true,
+  "deliver_sigs": [
+    "USR1",
+    "TERM",
+    "USR1"
+  ],
+  "dropped_sids": [],
+  "evidence": [
+    "deliver_preview.json",
+    "task_receipt.json",
+    "delivery_events.json"
+  ]
+}

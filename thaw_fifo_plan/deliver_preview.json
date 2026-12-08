@@ -1,0 +1,52 @@
+{
+  "group_id": "grp-alpha",
+  "mode": "fifo",
+  "frozen": true,
+  "pending_count": 3,
+  "plan": [
+    {
+      "sid": 1,
+      "task_id": "task-a1",
+      "sig": "USR1",
+      "keep": true,
+      "reason": "fifo-全量先入先出"
+    },
+    {
+      "sid": 2,
+      "task_id": "task-a1",
+      "sig": "TERM",
+      "keep": true,
+      "reason": "fifo-全量先入先出"
+    },
+    {
+      "sid": 3,
+      "task_id": "task-a1",
+      "sig": "USR1",
+      "keep": true,
+      "reason": "fifo-全量先入先出"
+    }
+  ],
+  "deliver_order": [
+    {
+      "sid": 1,
+      "sig": "USR1",
+      "task_id": "task-a1"
+    },
+    {
+      "sid": 2,
+      "sig": "TERM",
+      "task_id": "task-a1"
+    },
+    {
+      "sid": 3,
+      "sig": "USR1",
+      "task_id": "task-a1"
+    }
+  ],
+  "deliver_sigs": [
+    "USR1",
+    "TERM",
+    "USR1"
+  ],
+  "dropped": []
+}

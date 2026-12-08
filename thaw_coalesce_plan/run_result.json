@@ -1,0 +1,16 @@
+{
+  "mode": "coalesce",
+  "ok": true,
+  "deliver_sigs": [
+    "TERM",
+    "USR1"
+  ],
+  "dropped_sids": [
+    1
+  ],
+  "evidence": [
+    "deliver_preview.json",
+    "task_receipt.json",
+    "delivery_events.json"
+  ]
+}

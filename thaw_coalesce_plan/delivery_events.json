@@ -1,0 +1,22 @@
+[
+  {
+    "id": 6,
+    "kind": "解冻预备",
+    "detail": "grp-alpha 批次 batch-1 口档=coalesce，待投 3 笔，将投 2 笔"
+  },
+  {
+    "id": 7,
+    "kind": "投递",
+    "detail": "grp-alpha task-a1 <- TERM (sid=2, 序 1/2, 档=coalesce)"
+  },
+  {
+    "id": 8,
+    "kind": "投递",
+    "detail": "grp-alpha task-a1 <- USR1 (sid=3, 序 2/2, 档=coalesce)"
+  },
+  {
+    "id": 9,
+    "kind": "解冻合缝",
+    "detail": "grp-alpha 批次 batch-1 已提交：实投 2 笔，折叠作废 1 笔，冻组合缝同向"
+  }
+]

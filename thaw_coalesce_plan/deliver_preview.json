@@ -1,0 +1,51 @@
+{
+  "group_id": "grp-alpha",
+  "mode": "coalesce",
+  "frozen": true,
+  "pending_count": 3,
+  "plan": [
+    {
+      "sid": 1,
+      "task_id": "task-a1",
+      "sig": "USR1",
+      "keep": false,
+      "reason": "coalesce-同名被最后一笔顶替"
+    },
+    {
+      "sid": 2,
+      "task_id": "task-a1",
+      "sig": "TERM",
+      "keep": true,
+      "reason": "coalesce-同名留最后"
+    },
+    {
+      "sid": 3,
+      "task_id": "task-a1",
+      "sig": "USR1",
+      "keep": true,
+      "reason": "coalesce-同名留最后"
+    }
+  ],
+  "deliver_order": [
+    {
+      "sid": 2,
+      "sig": "TERM",
+      "task_id": "task-a1"
+    },
+    {
+      "sid": 3,
+      "sig": "USR1",
+      "task_id": "task-a1"
+    }
+  ],
+  "deliver_sigs": [
+    "TERM",
+    "USR1"
+  ],
+  "dropped": [
+    {
+      "sid": 1,
+      "sig": "USR1"
+    }
+  ]
+}

@@ -4,3 +4,5 @@ __pycache__/
 node_modules/
 dist/
 .DS_Store
+# 解冻投递床运行态（journal/服务输出），证据 JSON 与脚本照常入库
+thaw_*_plan/.state/

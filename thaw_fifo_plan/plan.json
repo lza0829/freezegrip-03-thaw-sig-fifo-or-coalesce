@@ -1,0 +1,13 @@
+{
+  "plan": "thaw_fifo_plan",
+  "mode": "fifo",
+  "rule": "严格按注入先后全量投出（先入先出），不做同名折叠",
+  "scenario": {
+    "group": "grp-alpha",
+    "task": "task-a1",
+    "pending_in_injection_order": ["USR1", "TERM", "USR1"]
+  },
+  "expected_deliver_order": ["USR1", "TERM", "USR1"],
+  "expected_delivered_count": 3,
+  "expected_dropped": []
+}

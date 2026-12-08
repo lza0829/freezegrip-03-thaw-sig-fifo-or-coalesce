@@ -1,0 +1,15 @@
+{
+  "plan": "thaw_coalesce_plan",
+  "mode": "coalesce",
+  "rule": "同名折叠只留最后一笔（最后注入者顶替早先同名），存活者按原注入位置排序",
+  "scenario": {
+    "group": "grp-alpha",
+    "task": "task-a1",
+    "pending_in_injection_order": ["USR1", "TERM", "USR1"]
+  },
+  "expected_deliver_order": ["TERM", "USR1"],
+  "expected_delivered_count": 2,
+  "expected_dropped": [
+    {"position": 1, "sig": "USR1", "reason": "同名被最后一笔 USR1 顶替"}
+  ]
+}

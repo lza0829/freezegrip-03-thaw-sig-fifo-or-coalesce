@@ -1,0 +1,27 @@
+[
+  {
+    "id": 6,
+    "kind": "解冻预备",
+    "detail": "grp-alpha 批次 batch-1 口档=fifo，待投 3 笔，将投 3 笔"
+  },
+  {
+    "id": 7,
+    "kind": "投递",
+    "detail": "grp-alpha task-a1 <- USR1 (sid=1, 序 1/3, 档=fifo)"
+  },
+  {
+    "id": 8,
+    "kind": "投递",
+    "detail": "grp-alpha task-a1 <- TERM (sid=2, 序 2/3, 档=fifo)"
+  },
+  {
+    "id": 9,
+    "kind": "投递",
+    "detail": "grp-alpha task-a1 <- USR1 (sid=3, 序 3/3, 档=fifo)"
+  },
+  {
+    "id": 10,
+    "kind": "解冻合缝",
+    "detail": "grp-alpha 批次 batch-1 已提交：实投 3 笔，折叠作废 0 笔，冻组合缝同向"
+  }
+]
